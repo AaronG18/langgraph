@@ -1,10 +1,9 @@
 name: UV Lock Upgrade
 
+# Scheduled runs were disabled in the fork: the workflow copies the upstream
+# automation but the fork cannot create PRs with GITHUB_TOKEN, so every weekly
+# run failed and emailed the owner. Keep manual triggering for maintenance.
 on:
-  schedule:
-    # run at midnight every Sunday
-    - cron: '0 0 * * 0'
-  # allow manual triggering
   workflow_dispatch:
 
 permissions:

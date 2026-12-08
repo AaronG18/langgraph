@@ -20,9 +20,10 @@
 
 name: Tag External Issues
 
+# Disabled the issues trigger in the fork: it requires a GitHub App whose
+# secrets are not present here, so every new upstream-style issue emailed a
+# failure. Manual backfill is still available when the App is configured.
 on:
-  issues:
-    types: [opened]
   workflow_dispatch:
     inputs:
       backfill_type:
